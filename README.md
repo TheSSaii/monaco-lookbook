@@ -1,5 +1,9 @@
 # MONACO — Lookbook Editorial 2026
 
+> **Propuesta no oficial.** Demo de portafolio sin afiliación con la marca; se retira a solicitud del negocio.
+
+![Vista previa del lookbook de MONACO](docs/preview.jpg)
+
 Catálogo interactivo y lookbook editorial de **MONACO Studio** (`@monaco_study`), diseñado con estética Dark Luxury Streetwear / Chrome Gothic. Sin precios visibles: cada pieza se consulta directo por WhatsApp con talla y referencia precargadas.
 
 - **Stack:** Vite + React 19 + TypeScript + Tailwind CSS v4.

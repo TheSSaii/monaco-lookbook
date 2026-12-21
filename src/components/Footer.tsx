@@ -110,7 +110,11 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 flex flex-col gap-2.5 border-t border-white/10 pt-6 text-[11px] leading-relaxed text-silver sm:flex-row sm:items-center sm:justify-between md:mt-14">
+        <p className="mt-10 text-[11px] leading-relaxed text-white/50">
+          Propuesta no oficial, sin afiliación con la marca; se retira a solicitud del negocio.
+        </p>
+
+        <div className="mt-6 flex flex-col gap-2.5 border-t border-white/10 pt-6 text-[11px] leading-relaxed text-silver sm:flex-row sm:items-center sm:justify-between md:mt-8">
           <p>© {year} MONACO Studio. Todos los derechos reservados.</p>
           <p className="text-white/55">
             Catálogo editorial sin precios en web. Disponibilidad por WhatsApp.
